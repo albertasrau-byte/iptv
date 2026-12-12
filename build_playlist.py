@@ -122,7 +122,8 @@ def main():
     if not a.netikrinti:
         with ThreadPoolExecutor(32) as ex:
             gyvi = list(ex.map(gyvas, [r["url"] for r in pasirinkti]))
-        pasirinkti = [r for r, g in zip(pasirinkti, gyvi) if g]
+        # Lietuviškus paliekam visada: GitHub serveriai JAV, o LRT rodo tik Lietuvoje
+        pasirinkti = [r for r, g in zip(pasirinkti, gyvi) if g or r["grupe"] == "Lietuviški"]
 
     tvarka = {"Lietuviški": 0, "Filmai rusų k.": 1, "Vaikams": 2, "Muzika": 3}
     pasirinkti.sort(key=lambda r: (tvarka[r["grupe"]], r["vardas"].lower()))
