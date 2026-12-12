@@ -1,0 +1,28 @@
+# Kasdienis grojaraščio atnaujinimas. (c) Albertas Raulinaitis
+name: Atnaujinti grojaraštį
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # kasdien ~05:17 Lietuvos laiku
+  workflow_dispatch:        # galima paleisti ranka
+
+permissions:
+  contents: write
+
+jobs:
+  atnaujinti:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sukurti grojaraštį
+        run: python3 build_playlist.py
+      - name: Įrašyti pakeitimus
+        run: |
+          git config user.name "grojarastis-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add grojarastis.m3u
+          git diff --cached --quiet || git commit -m "Grojaraštis atnaujintas $(date +%F)"
+          git push
