@@ -43,6 +43,8 @@ https://live.antenna-tv.com/katastrofy/index.m3u8
 https://live.antenna-tv.com/epos/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAFantasy.ru@HD" group-title="Filmai rusų k.",ANTENNA Fantasy
 https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru@HD" group-title="Filmai rusų k.",ANTENNA German Cinema
+https://live.antenna-tv.com/nemeckoe/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru@HD" group-title="Filmai rusų k.",ANTENNA History Movies
 https://live.antenna-tv.com/istoriya/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAKoreanCinema.ru@HD" group-title="Filmai rusų k.",ANTENNA Korean Cinema
@@ -111,6 +113,8 @@ https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" group-title="Filmai rusų k.",Nashe Novoe Kino (576p)
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" group-title="Filmai rusų k.",Novosilky TV (720p)
+https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 #EXTINF:-1 tvg-id="Russkiyroman.ru@SD" group-title="Filmai rusų k.",Russkiy roman (576p)
 https://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" group-title="Filmai rusų k.",Silk Way Cinema (1080p) [Geo-blocked]
@@ -187,6 +191,8 @@ https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3
 http://45.132.87.69:8080/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.jp@HD" group-title="Vaikams",Cartoon Network HD
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" group-title="Vaikams",Cartoon Network MENA (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Poland" group-title="Vaikams",Cartoonito CEE Poland (1080p)
 http://92.114.85.87:8007/play/a008
 #EXTINF:-1 tvg-id="CBBC.uk@SD" group-title="Vaikams",CBBC HD (1080p) (HEVC) [Geo-blocked]
@@ -274,8 +280,6 @@ https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg0
 https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Multilandia.ru@SD" group-title="Vaikams",Multilandia (576p)
 https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="NCMEducationalKidsChannel.us@SD" group-title="Vaikams",NCM Educational & Kids Channel
-https://reflect-npa.cablecast.tv/live-9/live/live.m3u8
 #EXTINF:-1 tvg-id="NickJr.cz@SD" group-title="Vaikams",Nick Jr.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_nick_jr/playlist.m3u8
@@ -413,6 +417,8 @@ https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 #EXTINF:-1 tvg-id="ShansonTV.ru@SD" group-title="Muzika",Shanson TV (576p)
 http://catchup.videoline.ru/shanson/index.m3u8
+#EXTINF:-1 tvg-id="SONGTVRussia.ru@SD" group-title="Muzika",SONGTV Russia
+https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
 #EXTINF:-1 tvg-id="Verba.ru@SD" group-title="Muzika",Verba (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
 #EXTINF:-1 tvg-id="VIVARussia.ru@SD" group-title="Muzika",VIVA Russia (1080p)
