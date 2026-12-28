@@ -61,8 +61,6 @@ https://live.antenna-tv.com/voennye/index.m3u8
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-id="BollywoodHD.ro@Russia" group-title="Filmai rusų k.",Bollywood HD Russia (576p)
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
-#EXTINF:-1 tvg-id="Cinema.ru@SD" group-title="Filmai rusų k.",Cinema
-http://catchup.videoline.ru/cinema/playlist.m3u8
 #EXTINF:-1 tvg-id="Domkino.ru@SD" group-title="Filmai rusų k.",Dom kino (576p)
 http://185.121.1.163:8083/DomKino/index.m3u8
 #EXTINF:-1 tvg-id="Dorama.ru@SD" group-title="Filmai rusų k.",Dorama (576p)
@@ -82,7 +80,7 @@ http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 tvg-id="Kinoman.ru@SD" group-title="Filmai rusų k.",Kinoman (576p)
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 tvg-id="Kinomix.ru@SD" group-title="Filmai rusų k.",Kinomix (576p)
-http://93.170.254.17/Kinomiks/index.m3u8
+http://185.121.1.163:8083/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-id="Kinopremyera.ru@HD" group-title="Filmai rusų k.",Kinopremyera (1080p)
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
 #EXTINF:-1 tvg-id="Kinosemja.ru@SD" group-title="Filmai rusų k.",Kinosemja (576p)
@@ -93,12 +91,8 @@ https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru@SD" group-title="Filmai rusų k.",Muzhskoe kino (576p)
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
-#EXTINF:-1 tvg-id="Muzhskoy.ru@HD" group-title="Filmai rusų k.",Muzhskoy HD (1080p)
-https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" group-title="Filmai rusų k.",Nashe Novoe Kino (576p)
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
-#EXTINF:-1 tvg-id="Russkiyroman.ru@SD" group-title="Filmai rusų k.",Russkiy roman (576p)
-https://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" group-title="Filmai rusų k.",Silk Way Cinema (1080p) [Geo-blocked]
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Gorkogo.ru@SD" group-title="Filmai rusų k.",Smotrim 100% Gorkogo (1080p)
@@ -115,20 +109,14 @@ http://178.134.1.158:8081/TVXXI/index.m3u8
 http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 tvg-id="vijuTV1000.ru@SD" group-title="Filmai rusų k.",viju TV1000 (576p)
 http://185.121.1.163:8083/TV1000/index.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000action.ru@HD" group-title="Filmai rusų k.",viju TV1000 action HD (1080p)
-http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru@SD" group-title="Filmai rusų k.",viju TV1000 russkoe (576p)
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="Domkino.ru@SD" group-title="Filmai rusų k.",Дом Кино (576p)
 https://streaming.thestream.cyou/live/44.m3u8
-#EXTINF:-1 tvg-id="KinoTV.ru@SD" group-title="Filmai rusų k.",КИНОТВ (576p)
-https://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Klassika.ru@SD" group-title="Filmai rusų k.",Смотрим 100% Классика
 https://player.smotrim.ru/iframe/stream/live_id/78a66c7c-df38-4091-b2e1-9eeeb4c96338
 #EXTINF:-1 tvg-id="3ABNKids.us@SD" group-title="Vaikams",3ABN Kids Network (720p)
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="4KidsTV.dz@SD" group-title="Vaikams",4Kids TV (1080p)
-http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-id="90sKids.us@SD" group-title="Vaikams",90's Kids
 https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
 #EXTINF:-1 tvg-id="90sKidsTV2.us@SD" group-title="Vaikams",90s Kids TV 2
@@ -151,14 +139,8 @@ http://178.134.1.158:8081/babytime/index.m3u8
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-id="BabyTV.uk@UK" group-title="Vaikams",BabyTV (576p)
 http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
-#EXTINF:-1 tvg-id="BabyTV.uk@MENA" group-title="Vaikams",BabyTV MENA (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
-#EXTINF:-1 tvg-id="BabyTV.uk@Netherlands" group-title="Vaikams",BabyTV Netherlands (480p)
-http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
 #EXTINF:-1 tvg-id="Balastan.kg@SD" group-title="Vaikams",Balastan
 https://stream.utrk.kg/tv/balastan/playlist.m3u8
-#EXTINF:-1 tvg-id="BlippiFriends.uk@SD" group-title="Vaikams",Blippi & Friends (720p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
 #EXTINF:-1 tvg-id="Boomerang.uk@SD" group-title="Vaikams",Boomerang (1080p)
 http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
 #EXTINF:-1 tvg-id="BotflixKids.us@HD" group-title="Vaikams",Botflix Kids (1080p)
@@ -173,16 +155,10 @@ https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 tvg-id="CartoonNetwork.pk@SD" group-title="Vaikams",Cartoon Network
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@France" group-title="Vaikams",Cartoon Network CEE France (720p)
-http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" group-title="Vaikams",Cartoon Network CEE Ukraine (576p)
 http://45.132.87.69:8080/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" group-title="Vaikams",Cartoon Network MENA (720p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.uk@SD" group-title="Vaikams",Cartoonito (576p)
 http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
-#EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" group-title="Vaikams",Cartoonito MENA (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
 #EXTINF:-1 tvg-id="CBBC.uk@SD" group-title="Vaikams",CBBC HD (1080p) (HEVC) [Geo-blocked]
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="CBeebies.uk@SD" group-title="Vaikams",CBeebies HD (1080p) (HEVC) [Geo-blocked]
@@ -200,8 +176,8 @@ http://5.57.74.130/Disney/index.m3u8
 http://58.147.140.106:8000/play/a0bi/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.ro@SD" group-title="Vaikams",Disney Junior (576i)
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
-#EXTINF:-1 tvg-id="DisneyXD.us@East" group-title="Vaikams",Disney XD (720p)
-http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+#EXTINF:-1 tvg-id="DisneyXD.us@East" group-title="Vaikams",Disney XD (1080p)
+http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 #EXTINF:-1 tvg-id="DoraTV.us@CA" group-title="Vaikams",Dora TV
 https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
 #EXTINF:-1 tvg-id="ducktv.sk@SD" group-title="Vaikams",ducktv (720p)
@@ -255,7 +231,7 @@ https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/userg
 #EXTINF:-1 tvg-id="MoonbugKids.uk@SD" group-title="Vaikams",Moonbug (1080p)
 https://dq2a9ghraf7sw.cloudfront.net/Moonbug.m3u8
 #EXTINF:-1 tvg-id="MoonbugKids.uk@SD" group-title="Vaikams",Moonbug Kids (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" group-title="Vaikams",Mr Bean Animated (1080p)
 https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MrBeanLiveAction.uk@SD" group-title="Vaikams",Mr Bean Live Action (1080p)
@@ -264,8 +240,6 @@ https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8
 https://jmp2.uk/plu-69fca9f9b9c0f0d444f631ca.m3u8
 #EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" group-title="Vaikams",Mr. Bean Anime (1080p)
 https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="NCMEducationalKidsChannel.us@SD" group-title="Vaikams",NCM Educational & Kids Channel
-https://reflect-npa.cablecast.tv/live-9/live/live.m3u8
 #EXTINF:-1 tvg-id="NickJrClub.au@AU" group-title="Vaikams",Nick Jr Club [Geo-blocked]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 https://i.mjh.nz/.r/10-nick-jr.m3u8
@@ -274,12 +248,8 @@ https://i.mjh.nz/.r/10-nick-jr.m3u8
 http://88.212.15.50/live/test_nick_jr/playlist.m3u8
 #EXTINF:-1 tvg-id="NickJrPlutoTV.us@CA" group-title="Vaikams",Nick Jr. Pluto TV
 https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8
-#EXTINF:-1 tvg-id="NickJrToo.uk@SD" group-title="Vaikams",Nick Jr. Too (540p)
-http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr_too/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.de@SD" group-title="Vaikams",Nickelodeon
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
-#EXTINF:-1 tvg-id="Nickelodeon.nl@HD" group-title="Vaikams",Nickelodeon HD
-http://edge02.cdn.omxx.net/live/hu/hu/nickelodeon/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="NickelodeonPlutoTV.us@SD" group-title="Vaikams",Nickelodeon Pluto TV (720p)
 https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.us@CA" group-title="Vaikams",NickToons
@@ -309,22 +279,16 @@ https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
 http://185.227.34.179:8080/jimjam/index.m3u8
 #EXTINF:-1 tvg-id="PopUp.uk@SD" group-title="Vaikams",Pop Up (1080p) [Geo-blocked]
 https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8
-#EXTINF:-1 tvg-id="RadostMoya.ru@SD" group-title="Vaikams",Radost Moya (576p)
-https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
-#EXTINF:-1 tvg-id="RUTVKids.ru@SD" group-title="Vaikams",RU.TV Kids (720p)
-https://rutvkids.ru/live/efir/index.m3u8
 #EXTINF:-1 tvg-id="RyanandFriends.us@SD" group-title="Vaikams",Ryan and Friends
 https://jmp2.uk/plu-5fb584b7613a31000789de5a.m3u8
 #EXTINF:-1 tvg-id="SkwadPlay.us@SD" group-title="Vaikams",SKWAD (1080p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
-#EXTINF:-1 tvg-id="SmileTV.ru@HD" group-title="Vaikams",Smile TV (720p)
-https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" group-title="Vaikams",Smotrim 100% Detskoe (1080p)
 https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
 #EXTINF:-1 tvg-id="SmurfTV.us@SD" group-title="Vaikams",Smurf TV (1080p)
 https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
 #EXTINF:-1 tvg-id="Solnce.ru@SD" group-title="Vaikams",Solnce (576p)
-http://217.114.191.150/Solnce/index.m3u8
+https://tv.mediacdn.ru/live/solntse/playlist.m3u8
 #EXTINF:-1 tvg-id="SpongeBobSquarePants.us@CA" group-title="Vaikams",SpongeBob SquarePants (720p)
 https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8
 #EXTINF:-1 tvg-id="StarzKidsFamily.us@East" group-title="Vaikams",Starz Kids & Family (1080p)
@@ -366,8 +330,6 @@ https://d1bpufuvfayfg8.cloudfront.net/ZooMoo.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru@SD" group-title="Vaikams",Карусель (540p) [Geo-blocked]
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
-#EXTINF:-1 tvg-id="RadostMoya.ru@SD" group-title="Vaikams",Радость моя (576p)
-https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" group-title="Vaikams",Смотрим 100% Детское
 https://player.smotrim.ru/iframe/stream/live_id/29d87e02-f367-48b1-b63e-6ce7923ab089
 #EXTINF:-1 tvg-id="Solnce.ru@SD" group-title="Vaikams",Солнце (450p) [Geo-blocked]
@@ -391,8 +353,6 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed7590affe00013a80b0/720p.m3u8
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8
 #EXTINF:-1 tvg-id="BRIDGEVostok.ru@SD" group-title="Muzika",BRIDGE Vostok (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
-#EXTINF:-1 tvg-id="DanceHits80.ru@SD" group-title="Muzika",DanceHits80
-http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 tvg-id="FONMusic.ru@SD" group-title="Muzika",FON Music (576p)
 http://185.121.1.163:8083/THTMusic/index.m3u8
 #EXTINF:-1 tvg-id="HitFM.md@SD" group-title="Muzika",Hit FM (1080p)
@@ -403,8 +363,8 @@ https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 http://185.121.1.163:8083/MUZTV/index.m3u8
 #EXTINF:-1 tvg-id="RUTV.ru@SD" group-title="Muzika",RU.TV (1080p)
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
-#EXTINF:-1 tvg-id="ShansonTV.ru@SD" group-title="Muzika",Shanson TV (576p)
-http://catchup.videoline.ru/shanson/index.m3u8
+#EXTINF:-1 tvg-id="ShansonTV.ru@SD" group-title="Muzika",Shanson TV (576p) [Geo-blocked]
+https://streaming.thestream.cyou/live/7009.m3u8
 #EXTINF:-1 tvg-id="Verba.ru@SD" group-title="Muzika",Verba (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
 #EXTINF:-1 tvg-id="VIVARussia.ru@SD" group-title="Muzika",VIVA Russia (1080p)
